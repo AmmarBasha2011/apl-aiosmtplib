@@ -1,20 +1,20 @@
 {
-  "name": "aiosmtplib",
-  "package": "aiosmtplib",
-  "version": "1.0.0",
-  "title": "مكتبة aiosmtplib — مكتبة aiosmtplib للغة APL للغة APL",
-  "description": "مكتبة aiosmtplib للغة APL. كلمات عربية للغة APL تلف حزمة aiosmtplib.",
-  "entry": "aiosmtplib_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aiosmtplib"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aiosmtplib"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aiosmtplib"
+ "name": "aiosmtplib",
+ "package": "aiosmtplib",
+ "version": "1.0.0",
+ "title": "مكتبة aiosmtplib للغة APL",
+ "description": "مكتبة aiosmtplib للغة APL. كلمات عربية للغة APL تلف حزمة aiosmtplib.",
+ "entry": "aiosmtplib_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aiosmtplib"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aiosmtplib"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aiosmtplib"
 }
