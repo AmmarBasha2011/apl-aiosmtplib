@@ -3,7 +3,7 @@
  "package": "aiosmtplib",
  "version": "1.0.0",
  "title": "مكتبة aiosmtplib للغة APL",
- "description": "مكتبة aiosmtplib للغة APL. كلمات عربية للغة APL تلف حزمة aiosmtplib.",
+ "description": "عميل SMTP غير متزامن بأسماء عربية: إرسال الرسائل، ومصادقة PLAIN وCRAM-MD5 وXOAUTH2.",
  "entry": "aiosmtplib_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
